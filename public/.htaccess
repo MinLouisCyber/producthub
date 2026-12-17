@@ -1,0 +1,7 @@
+Options -Indexes
+DirectoryIndex index.php
+RewriteEngine On
+RewriteRule ^(action|export)\.php$ index.php?page=$1 [QSA,END]
+<FilesMatch "^\.|\.(sql|md|ini|log)$">
+    Require all denied
+</FilesMatch>

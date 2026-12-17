@@ -1,0 +1,9 @@
+{
+    "[php]": {
+        "editor.stickyScroll.enabled": false,
+        "editor.wordWrap": "off",
+        "editor.wrappingIndent": "indent",
+        "editor.minimap.enabled": false,
+        "editor.tabSize": 4
+    }
+}

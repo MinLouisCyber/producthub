@@ -1,0 +1,8 @@
+Options -Indexes
+RewriteEngine On
+# XAMPP phục vụ cả đường dẫn /producthub/ lẫn /producthub/public/.
+RewriteRule ^(?:app|config|database|tools)(?:/|$) - [F,NC]
+RewriteRule ^\. - [F]
+RewriteRule ^(?:index\.php)?$ public/index.php [END]
+RewriteRule ^(action|export)\.php$ public/index.php?page=$1 [QSA,END]
+RewriteRule ^(assets|uploads)/(.*)$ public/$1/$2 [END]
